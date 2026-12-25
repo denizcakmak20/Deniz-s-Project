@@ -1,0 +1,10 @@
+# Ham kişisel veriler - GitHub'a GİTMEYECEK
+data/raw/
+*.zip
+conversations.json
+MyActivity.json
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
